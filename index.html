@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For my baby 🤍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scrapbook">
+
+    <!-- COVER -->
+    <section class="page active" id="cover">
+      <div class="cover-card">
+        <img src="assets/peas.jpeg" alt="Peas card cover" class="cover-img" />
+        <h1>For my baby 🤍</h1>
+        <p>peas know I’m thinking of you</p>
+        <button onclick="nextPage()">open the pod</button>
+      </div>
+    </section>
+
+    <!-- NOTE -->
+    <section class="page" id="note">
+      <div class="paper note-paper">
+        <span class="tape tape-left"></span>
+        <span class="tape tape-right"></span>
+
+        <h2>My love,</h2>
+
+        <p>
+          I wanted to make you something small and soft, not to overwhelm you
+          or make you feel like you have to respond a certain way, but because
+          I care about you and I wanted you to feel that care today.
+        </p>
+
+        <p>
+          I’ve been thinking about us — the version of us that I love most.
+          The version where we feel warm and silly and safe with each other.
+          The version where you feel like my person and I feel like yours.
+        </p>
+
+        <p>
+          That version of us means so much to me, and I hate when I do anything
+          that makes it feel farther away. I know that when I let my stress,
+          fear, or emotions come out in a hurtful way, it affects your peace
+          and how safe you feel with me. I need to take that seriously.
+        </p>
+
+        <p>
+          I don’t want my feelings to become something you have to manage or
+          survive. I want to be more careful with you, speak to you with more
+          respect even when I’m overwhelmed, and protect the softness between us.
+        </p>
+
+        <p>
+          You deserve patience from me. You deserve warmth, respect, steadiness,
+          and peace. I see how much that matters. I see how much you matter.
+        </p>
+
+        <p>
+          I’m not asking you to magically feel okay right away. I just wanted
+          to give you a little reminder that I love you very much, I’m thinking
+          about you, and I’m choosing to be more careful with something that
+          means this much to me.
+        </p>
+
+        <p class="signoff">
+          Always on your side,<br />
+          your little pea 🤍
+        </p>
+
+        <button onclick="nextPage()">next little page</button>
+      </div>
+    </section>
+
+    <!-- PLEASE KNOW -->
+    <section class="page" id="know">
+      <div class="paper small-paper">
+        <span class="tape tape-center"></span>
+        <h2>Please know that...</h2>
+
+        <div class="click-lines">
+          <p class="hidden-line">I love you very much.</p>
+          <p class="hidden-line">I care about your peace.</p>
+          <p class="hidden-line">I’m sorry for making things heavier.</p>
+          <p class="hidden-line">I’m grateful for us.</p>
+          <p class="hidden-line">I’m still on your side. Always.</p>
+        </div>
+
+        <button id="revealBtn">tap for a little more</button>
+        <button class="secondary" onclick="nextPage()">our little moments</button>
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section class="page" id="photos">
+      <h2 class="photo-title">little pieces of us I love</h2>
+
+      <div class="polaroid-board">
+        <figure class="polaroid rotate-left">
+          <img src="assets/photo1.jpeg" alt="Us photo 1" />
+          <figcaption>my favorite place</figcaption>
+        </figure>
+
+        <figure class="polaroid rotate-right">
+          <img src="assets/photo2.jpeg" alt="Us photo 2" />
+          <figcaption>my person</figcaption>
+        </figure>
+
+        <figure class="polaroid rotate-left small">
+          <img src="assets/photo3.jpeg" alt="Us photo 3" />
+          <figcaption>worth protecting</figcaption>
+        </figure>
+      </div>
+
+      <button onclick="nextPage()">last page</button>
+    </section>
+
+    <!-- END -->
+    <section class="page" id="end">
+      <div class="paper end-paper">
+        <span class="tape tape-center"></span>
+        <h2>I love you, baby.</h2>
+        <p>
+          I’m sorry. I’m thinking of you.  
+          And I’m sending you the biggest tiny pea hug.
+        </p>
+        <p class="heart">🤍</p>
+        <button onclick="restart()">read again</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
